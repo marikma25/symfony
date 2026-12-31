@@ -1,0 +1,13 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}O projektu{% endblock %}
+
+{% block body %}
+    <h1>O projektu</h1>
+    <p>Školní projekt, který používá:</p>
+    <ul>
+        {% for technology in technologies %}
+            <li>{{ technology }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

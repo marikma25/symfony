@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Symfony web{% endblock %}</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="{{ app.request.basePath }}/style.css">
+</head>
+<body>
+    <nav>
+        <a href="{{ path('page_home') }}">Domů</a>
+        <a href="{{ path('page_about') }}">O projektu</a>
+        <a href="{{ path('page_hello', {name: 'Petr'}) }}">Pozdrav</a>
+    </nav>
+    <main>
+        {% block body %}{% endblock %}
+    </main>
+</body>
+</html>
